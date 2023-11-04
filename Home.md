@@ -8,4 +8,4 @@ Bueno el tema es que ya no será 100% java, esto porque encontré  una excelente
 
 https://github.com/tiosolid/array_edit
 
-Bueno entonces ahora estaré entretenido por mi abrumador trabajo y en mis tiempos libres generando el EMV Applet, la siguiente entrega espero publicar el mismo y el código java asociado.  
+Bueno entonces ahora estaré entretenido por mi abrumador trabajo y en mis tiempos libres generando el EMV Applet, la siguiente entrega espero publicar el mismo y el código java asociado. Aún no tengo definido la version del Applet for Java Card, ni el tipo de chip a utilizar que seguro será un JCOP 4 EMV.
